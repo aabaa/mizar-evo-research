@@ -2,6 +2,11 @@
 
 [Processor and language specification](https://github.com/aabaa/mizar-evo) · [Independent formalization](https://github.com/aabaa/mizar-evo-formal) · [Mathematical library](https://github.com/aabaa/mizar-evo-mml)
 
+## Research
+
+- [研究計画（日本語）](research-agenda.md)
+- [一階述語論理とソフト型の組み合わせは、どの処理を速くするか](experiments/fol-soft-types/README.md) · B2 / C2 literature review and proposed experiments (Japanese)
+
 ## Presentations
 
 | Date | Material | Slides | Text |
